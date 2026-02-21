@@ -25,11 +25,10 @@ These tables were merged using shared keys such as `raceId`, `driverId`, `constr
 
 ## Key Insights
 
-- Clear dominance cycles exist across different Formula 1 eras.
-- Pole position strongly correlates with race victory, but conversion efficiency varies by driver and constructor.
-- Some drivers demonstrate exceptional pole-to-win efficiency.
-- Team dominance shifts over decades, often aligned with regulatory and technological changes.
-- The Portuguese Grand Prix analysis highlights location-specific performance trends.
+- Lewis Hamilton shows one of the highest pole-to-win conversion efficiencies in modern F1, and we can also see in the graphs the 6 years of the Mercedes dominance where they won all titles between 2014 to 2020.
+- Ferrari achieved significant dominance in the early 2000s during the "Schumacher era", marking one of the most successful periods in the team's history.
+- Pole position strongly correlates with race victory, but does not guarantee success.
+- In the Portuguese Grand Prix, when it was raced in Estoril, Williams emerged as the most successful constructor. Ayrton Senna and Nigel Mansell share the record for most wins at this location.
 
 ## Tools Used
 
